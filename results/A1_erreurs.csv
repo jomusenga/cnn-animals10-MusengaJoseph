@@ -1,0 +1,11 @@
+n°,fichier,réel,prédit,proba prédite,proba classe réelle
+1,gatto/eb3cb90829f6093ed1584d05fb1d4e9fe777ead218ac104497f5c978a7eebdbb_640.jpg,Chat,Araignée,1.0,0.0
+2,farfalla/OIP-wR0qPtFAZNAEK5yRr9uVXwAAAA.jpeg,Papillon,Araignée,0.993,0.002
+3,gallina/OIP-J31uzi6nCTSeUcWEHtZXjwHaFj.jpeg,Poule,Araignée,0.989,0.001
+4,gallina/OIP-jWyyPIdqY9BwyoreibH0mAHaD4.jpeg,Poule,Araignée,0.983,0.0
+5,farfalla/OIP-xTvQNBk_VuZhvbDvdud2bwHaEK.jpeg,Papillon,Araignée,0.979,0.004
+6,gatto/1531.jpeg,Chat,Araignée,0.969,0.01
+7,scoiattolo/OIP-VExemZo33TNSt_jt5IwaPAHaE7.jpeg,Écureuil,Araignée,0.959,0.008
+8,pecora/OIP-Ax1IpC8UZNoTzenNrCwSZgHaCl.jpeg,Mouton,Araignée,0.952,0.0
+9,cavallo/OIP-nARmcgc5PT2QusfQ2LP8YgAAAA.jpeg,Cheval,Araignée,0.934,0.008
+10,gallina/OIP-7_cQuxK0H5hEKAvZt_SisAHaEK.jpeg,Poule,Araignée,0.929,0.008

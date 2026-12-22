@@ -1,0 +1,11 @@
+n°,fichier,réel,prédit,proba prédite,proba classe réelle
+1,mucca/OIP-Clk22EfdRb623jSiUv3E6wHaEc.jpeg,Vache,Poule,1.0,0.0
+2,scoiattolo/OIP-uw1eVwUgXCHiBkVA5yU-wwHaFj.jpeg,Écureuil,Chien,1.0,0.0
+3,mucca/OIP-G725phaTAmA_QdNdnqIWTwHaE8.jpeg,Vache,Cheval,1.0,0.0
+4,mucca/OIP-MCW7-Sx3KUR2oJNYDoaLSgEsDq.jpeg,Vache,Cheval,1.0,0.0
+5,mucca/OIP-kzmcLMcvWDRa7myr16R6sAHaDf.jpeg,Vache,Mouton,0.999,0.001
+6,mucca/OIP-wilcpy1nOuylDxcSmsux1wAAAA.jpeg,Vache,Mouton,0.999,0.0
+7,farfalla/OIP-P5oUhp9zDeAKs1smXhHRawHaFj.jpeg,Papillon,Araignée,0.999,0.001
+8,gatto/934.jpeg,Chat,Chien,0.998,0.002
+9,cavallo/OIP-cqIuXNp2b8uTF6BCLJj3wgHaIi.jpeg,Cheval,Vache,0.997,0.003
+10,mucca/OIP-h5tyNnunXV_KlhX-0yN1TAHaE5.jpeg,Vache,Mouton,0.996,0.0

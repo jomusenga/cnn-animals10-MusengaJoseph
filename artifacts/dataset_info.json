@@ -1,0 +1,14 @@
+{
+  "source": "https://www.kaggle.com/datasets/alessiocorrado99/animals10",
+  "version": "/kaggle/input/animals10",
+  "download_date": "2026-12-19",
+  "n_images_total": 26179,
+  "n_excluded": 0,
+  "n_kept": 26179,
+  "seed": 42,
+  "split_sizes": {
+    "train": 18325,
+    "val": 3927,
+    "test": 3927
+  }
+}
