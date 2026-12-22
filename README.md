@@ -3,7 +3,7 @@
 Master IA (DIT), cohorte de mars · Cours de Deep Learning · Devoir de la partie 7
 **Auteur : Joseph MUSENGA KABONGO**
 
-**Vidéo de présentation (7–10 min) :** *(lien à ajouter)*
+**Vidéo de présentation (7–10 min) :** https://drive.google.com/file/d/1wz3K9As92xNm4SKxrZmZzxahlUKTeBv-/view?usp=sharing
 
 ## Objectif
 
